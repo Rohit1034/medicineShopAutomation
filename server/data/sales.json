@@ -1,0 +1,112 @@
+[
+  {
+    "saleId": "SALE1764148137080",
+    "medicines": [
+      {
+        "medicineId": "6925fac12c332f710bced36b",
+        "tradeName": "coca",
+        "quantity": 5,
+        "unitPrice": 3,
+        "totalPrice": 15,
+        "expiryDate": "2025-11-30T00:00:00.000Z"
+      }
+    ],
+    "subtotal": 15,
+    "gstAmount": 0.75,
+    "gstRate": 5,
+    "discount": 0,
+    "totalAmount": 15.75,
+    "paymentMethod": "cash",
+    "saleDate": "2025-11-26T09:08:57.081Z",
+    "receiptPrinted": false,
+    "createdAt": "2025-11-26T09:08:57.081Z"
+  },
+  {
+    "saleId": "SALE1764140259623",
+    "medicines": [
+      {
+        "medicineId": "6925fac12c332f710bced36b",
+        "tradeName": "coca",
+        "quantity": 4,
+        "unitPrice": 3,
+        "totalPrice": 12,
+        "expiryDate": "2025-11-30T00:00:00.000Z"
+      }
+    ],
+    "subtotal": 12,
+    "gstAmount": 0.6,
+    "gstRate": 5,
+    "discount": 0,
+    "totalAmount": 12.6,
+    "paymentMethod": "cash",
+    "saleDate": "2025-11-26T06:57:39.623Z",
+    "receiptPrinted": false,
+    "createdAt": "2025-11-26T06:57:39.623Z"
+  },
+  {
+    "saleId": "SALE1764096788393",
+    "medicines": [
+      {
+        "medicineId": "6925fac12c332f710bced36b",
+        "tradeName": "coca",
+        "quantity": 3,
+        "unitPrice": 3,
+        "totalPrice": 9,
+        "expiryDate": "2025-11-30T00:00:00.000Z"
+      }
+    ],
+    "subtotal": 9,
+    "gstAmount": 0.45,
+    "gstRate": 5,
+    "discount": 2,
+    "totalAmount": 7.449999999999999,
+    "paymentMethod": "cash",
+    "saleDate": "2025-11-25T18:53:08.393Z",
+    "receiptPrinted": false,
+    "createdAt": "2025-11-25T18:53:08.393Z"
+  },
+  {
+    "saleId": "SALE1764092857493",
+    "medicines": [
+      {
+        "medicineId": "1",
+        "tradeName": "Aspirin",
+        "quantity": 13,
+        "unitPrice": 5.99,
+        "totalPrice": 77.87,
+        "expiryDate": "2025-12-31"
+      }
+    ],
+    "subtotal": 77.87,
+    "gstAmount": 3.8935000000000004,
+    "gstRate": 5,
+    "discount": 0,
+    "totalAmount": 81.76350000000001,
+    "paymentMethod": "cash",
+    "saleDate": "2025-11-25T17:47:37.493Z",
+    "receiptPrinted": false,
+    "createdAt": "2025-11-25T17:47:37.493Z"
+  },
+  {
+    "saleId": "SALE1764092636586",
+    "medicines": [
+      {
+        "medicineId": "1",
+        "tradeName": "Aspirin",
+        "quantity": 2,
+        "unitPrice": 5.99,
+        "totalPrice": 11.98,
+        "expiryDate": "2025-12-31"
+      }
+    ],
+    "subtotal": 11.98,
+    "gstAmount": 0.5990000000000001,
+    "gstRate": 5,
+    "discount": 0,
+    "totalAmount": 12.579,
+    "paymentMethod": "cash",
+    "saleDate": "2025-11-25T17:43:56.586Z",
+    "receiptPrinted": false,
+    "createdAt": "2025-11-25T17:43:56.586Z"
+  }
+]
